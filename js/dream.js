@@ -41,7 +41,9 @@ function init(){
 /* =====================================================  HERO: SCROLL-SCRUBBED FOOTAGE OF THE DREAM MUSEUM  ===================================================== */
 var roomEl=$("room"),vid=$("path-video"),capK=$("path-k"),capH=$("path-h"),capEl=$("path-cap"),cue=$("scroll-cue"),pbar=$("path-bar");
 var mx=0,my=0,tmx=0,tmy=0,roomP=0,roomCur=0,vidReady=false,vidDur=0,capIdx=-1;
-var SRC=(new URLSearchParams(location.search)).get("src")||"media/flow/dream-museum.mp4";
+/* ?src= is only accepted for files on this same site under /media/flow/ (so a crafted link cannot load anything else) */
+function safeSrc(p,dir){if(!p)return null;try{var u=new URL(p,location.href);return u.origin===location.origin&&u.pathname.indexOf("/"+dir+"/")!==-1?u.pathname+u.search:null}catch(e){return null}}
+var SRC=safeSrc((new URLSearchParams(location.search)).get("src"),"media/flow")||"media/flow/dream-museum.mp4";
 var BEATS=[[0,.18,"The path","There is a museum at the end of this road."],[.18,.36,"The plaza","It holds what humanity achieved from 2006 to 2026."],[.36,.54,"The gate","Real photographs. Official videos. Linked sources."],[.54,.72,"The great hall","Then everything planned for the next twenty years."],[.72,.9,"The last door","Plans move. Records do not."],[.9,1.01,"Keep scrolling","Six rooms. Forty-one exhibits."]];
 function sizeRoom(){}
 ScrollTrigger.create({trigger:roomEl,start:"top top",end:"bottom bottom",onUpdate:function(s){roomP=s.progress}});

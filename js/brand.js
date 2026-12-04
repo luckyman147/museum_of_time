@@ -1,7 +1,9 @@
 /* Drop-in logo: if media/brand/logo.png exists, it replaces the built-in logo everywhere (top bar, loader, browser tab icon).
    Make it with scripts/make_logo.py. For a quick try without installing: add ?logo=media/brand/yourfile.png to the page address. */
 (function(){
-  var q=new URLSearchParams(location.search).get("logo");
+  /* ?logo= is only accepted for files on this same site under /media/brand/ */
+  function safe(p,dir){if(!p)return null;try{var u=new URL(p,location.href);return u.origin===location.origin&&u.pathname.indexOf("/"+dir+"/")!==-1?u.pathname+u.search:null}catch(e){return null}}
+  var q=safe(new URLSearchParams(location.search).get("logo"),"media/brand");
   var src=q||"media/brand/logo.png?v=1";
   function apply(){
     var im=new Image();
