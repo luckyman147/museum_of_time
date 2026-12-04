@@ -1,0 +1,10 @@
+# local scratch, not part of the site
+data/preview/
+scripts/room.before-*.js
+__pycache__/
+*.pyc
+.claude/
+.DS_Store
+Thumbs.db
+node_modules/
+.netlify/

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Museum of the Future, classic version</title>
+<meta name="description" content="A museum of real achievements, 2006 to 2046. Every exhibit links to its source, with real photos and official videos.">
+<link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="site">
+  <a class="brand" href="#/"><span aria-hidden="true">◐</span> Museum of the Future</a>
+  <nav aria-label="Main">
+    <a href="#/timeline">Timeline</a>
+    <a href="#/rooms">Rooms</a>
+    <a href="#/nobel">Nobel Prizes</a>
+    <a href="#/future">Future wing</a>
+    <a href="#/tour/0" class="cta">Guided tour</a>
+    <a href="index.html">3D version</a>
+  </nav>
+  <div class="tools" role="group" aria-label="Display settings">
+    <button type="button" id="txt-down" aria-label="Smaller text">A−</button>
+    <button type="button" id="txt-up" aria-label="Larger text">A+</button>
+    <button type="button" id="contrast" aria-pressed="false">High contrast</button>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<p id="live" class="sr" aria-live="polite"></p>
+<footer class="site">
+  <p>Every image shows its author and licence; videos are embedded from their official uploaders and only load when you press play. Summaries are short and should be checked against the linked sources. The future wing shows plans and forecasts, not facts.</p>
+  <p>Nobel Prize data: <a href="https://www.nobelprize.org">nobelprize.org</a> open API.</p>
+</footer>
+<noscript><p style="padding:1rem">This museum needs JavaScript to list its exhibits.</p></noscript>
+<script src="data/exhibits.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
+</body>
+</html>

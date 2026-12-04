@@ -1,0 +1,672 @@
+[
+ {
+  "id": "rosetta-philae",
+  "year": 2014,
+  "room": "space",
+  "images": [
+   {
+    "file": "media/images/rosetta-philae-1.jpg",
+    "bytes": 202609,
+    "title": "File:Comet 67P Philae landing site 20141030 NavCam mosaic.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Comet_67P_Philae_landing_site_20141030_NavCam_mosaic.jpg",
+    "license": "CC BY-SA 3.0 igo",
+    "author": "ESA/Rosetta/NAVCAM, CC BY-SA IGO 3.0"
+   },
+   {
+    "file": "media/images/rosetta-philae-2.png",
+    "bytes": 770636,
+    "title": "File:ESA Rosetta NAVCAM Agilkia landing site on comet 67P 20141106 mosaic-it-labelled.PNG",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ESA_Rosetta_NAVCAM_Agilkia_landing_site_on_comet_67P_20141106_mosaic-it-labelled.PNG",
+    "license": "CC BY-SA 3.0 igo",
+    "author": "ESA/Rosetta/NAVCAM, CC BY-SA IGO 3.0\nderivative work: Harlock81 (talk)"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "wlcv6tZ9TII",
+    "channel": "European Space Agency, ESA",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "9qpZ2sqCRyg",
+    "channel": "European Space Agency, ESA",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "falcon9-landing",
+  "year": 2015,
+  "room": "space",
+  "images": [
+   {
+    "file": "media/images/falcon9-landing-1.jpg",
+    "bytes": 116379,
+    "title": "File:Falcon 9 first stage at LZ-1(one).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_at_LZ-1(one).jpg",
+    "license": "CC0",
+    "author": "SpaceX Photos"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "ANv5UfZsvZQ",
+    "channel": "SpaceX",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "hCeIG06iAEA",
+    "channel": "NASA's Kennedy Space Center",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "eht-black-hole",
+  "year": 2019,
+  "room": "space",
+  "images": [
+   {
+    "file": "media/images/eht-black-hole-1.jpg",
+    "bytes": 21173,
+    "title": "File:Black hole - Messier 87.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
+    "license": "CC BY 4.0",
+    "author": "Event Horizon Telescope"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "26I_M7Q-aqA",
+    "channel": "National Science Foundation News",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "crew-dragon-demo2",
+  "year": 2020,
+  "room": "space",
+  "images": [
+   {
+    "file": "media/images/crew-dragon-demo2-1.jpg",
+    "bytes": 236252,
+    "title": "File:SpaceX Demo-2 Crew Walkout (NHQ202005270012).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SpaceX_Demo-2_Crew_Walkout_(NHQ202005270012).jpg",
+    "license": "Public domain",
+    "author": "Bill Ingalls"
+   },
+   {
+    "file": "media/images/crew-dragon-demo2-2.jpg",
+    "bytes": 214947,
+    "title": "File:SpaceX Demo-2 Landing (NHQ202008020015).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SpaceX_Demo-2_Landing_(NHQ202008020015).jpg",
+    "license": "Public domain",
+    "author": "Bill Ingalls"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "4ZOIYEuf5F4",
+    "channel": "NASA's Kennedy Space Center",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "bIraXAtdQlk",
+    "channel": "NASA Video",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "jwst-first-images",
+  "year": 2022,
+  "room": "space",
+  "images": [
+   {
+    "file": "media/images/jwst-first-images-1.jpg",
+    "bytes": 244201,
+    "title": "File:Webb's First Deep Field.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
+    "license": "Public domain",
+    "author": "NASA, ESA, CSA, and STScI"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "QUjnYNNJFe0",
+    "channel": "Space Telescope Science Institute",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "higgs-cern",
+  "year": 2012,
+  "room": "physics",
+  "images": [
+   {
+    "file": "media/images/higgs-cern-1.jpg",
+    "bytes": 391065,
+    "title": "File:CERN LHC CMS 02.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:CERN_LHC_CMS_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "SimonWaldherr"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "m-dNqCbRc_Y",
+    "channel": "CERN",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "ligo-gw",
+  "year": 2015,
+  "room": "physics",
+  "images": [
+   {
+    "file": "media/images/ligo-gw-1.jpg",
+    "bytes": 363080,
+    "title": "File:LIGO at Hanford, Washington (LIGO Pic 09-CC).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:LIGO_at_Hanford,_Washington_(LIGO_Pic_09-CC).jpg",
+    "license": "CC BY 4.0",
+    "author": "NOIRLab/LIGO/NSF/AURA/T. Matsopoulos"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "aEPIwEJmZyE",
+    "channel": "National Science Foundation News",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "nif-fusion",
+  "year": 2022,
+  "room": "physics",
+  "images": [
+   {
+    "file": "media/images/nif-fusion-1.jpg",
+    "bytes": 308963,
+    "title": "File:National Ignition Facility's target chamber.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:National_Ignition_Facility%27s_target_chamber.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Lawrence Livermore National Security"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "71gqaFoix1w",
+    "channel": "Lawrence Livermore National Laboratory",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "K2ktAL4rGuY",
+    "channel": "U.S. Department of Energy",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "crispr",
+  "year": 2012,
+  "room": "life",
+  "images": [
+   {
+    "file": "media/images/crispr-1.jpg",
+    "bytes": 882771,
+    "title": "File:CRISPR.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:CRISPR.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bioanthropologist1"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "e8OX5lNAMO4",
+    "channel": "Nobel Prize",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "ips-cells",
+  "year": 2012,
+  "room": "life",
+  "images": [
+   {
+    "file": "media/images/ips-cells-1.jpg",
+    "bytes": 152184,
+    "title": "File:Francis Collins Shinya Yamanaka and Michael Gottesman.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Francis_Collins_Shinya_Yamanaka_and_Michael_Gottesman.jpg",
+    "license": "Public domain",
+    "author": "National Institutes of Health"
+   },
+   {
+    "file": "media/images/ips-cells-2.jpg",
+    "bytes": 359927,
+    "title": "File:IPS cells in MIRAI EXPO.JPG",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:IPS_cells_in_MIRAI_EXPO.JPG",
+    "license": "CC BY-SA 4.0",
+    "author": "Yuki Ito"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "mrna-vaccine",
+  "year": 2020,
+  "room": "life",
+  "images": [
+   {
+    "file": "media/images/mrna-vaccine-1.jpg",
+    "bytes": 68409,
+    "title": "File:Solo-mrna-vaccine-17.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Solo-mrna-vaccine-17.jpg",
+    "license": "CC BY 4.0",
+    "author": "Spencerbdavis"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "transformer",
+  "year": 2017,
+  "room": "ai",
+  "images": [
+   {
+    "file": "media/images/ai/transformer-1.png",
+    "bytes": 210045,
+    "title": "File:Transformer, full architecture.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png",
+    "license": "CC BY 4.0",
+    "author": "dvgodoy"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "alphago",
+  "year": 2016,
+  "room": "ai",
+  "images": [
+   {
+    "file": "media/images/ai/alphago-1.jpg",
+    "bytes": 407090,
+    "title": "File:AlphaGo computer rack.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg",
+    "license": "CC0",
+    "author": "Immigrant laborer"
+   },
+   {
+    "file": "media/images/ai/alphago-2.jpg",
+    "bytes": 285906,
+    "title": "File:Lee Sedol (B) vs AlphaGo (W) - Game 4.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lee_Sedol_(B)_vs_AlphaGo_(W)_-_Game_4.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Wesalius"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "WXuK6gekU1Y",
+    "channel": "Google DeepMind",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "alphafold",
+  "year": 2020,
+  "room": "ai",
+  "images": [
+   {
+    "file": "media/images/alphafold-1.png",
+    "bytes": 331404,
+    "title": "File:AlphaFold Prediction of ZNF821 Protein.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:AlphaFold_Prediction_of_ZNF821_Protein.png",
+    "license": "CC BY-SA 4.0",
+    "author": "Glitt006"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "gg7WjuFs8F4",
+    "channel": "Google DeepMind",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "chatgpt",
+  "year": 2022,
+  "room": "ai",
+  "images": [
+   {
+    "file": "media/images/ai/chatgpt-1.png",
+    "bytes": 158011,
+    "title": "File:ChatGPT.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ChatGPT.png",
+    "license": "CC BY 3.0",
+    "author": "Lugab89"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "tesla-roadster",
+  "year": 2008,
+  "room": "energy",
+  "images": [
+   {
+    "file": "media/images/tesla-roadster-1.jpg",
+    "bytes": 281659,
+    "title": "File:2008 Tesla Roadster Petersen Automotive Museum.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2008_Tesla_Roadster_Petersen_Automotive_Museum.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "TaurusEmerald"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "tesla-model-s",
+  "year": 2012,
+  "room": "energy",
+  "images": [
+   {
+    "file": "media/images/tesla-model-s-1.jpg",
+    "bytes": 239856,
+    "title": "File:Resized Tesla Model S rear NAIAS 2012.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Resized_Tesla_Model_S_rear_NAIAS_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Autoviva, uploaded by TM"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "li-ion",
+  "year": 2019,
+  "room": "energy",
+  "images": [
+   {
+    "file": "media/images/li-ion-1.jpg",
+    "bytes": 361844,
+    "title": "File:18650 and 21700 lithium ion battery cell.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:18650_and_21700_lithium_ion_battery_cell.jpg",
+    "license": "CC0",
+    "author": "Sevenethics"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "zy1BhVhpGN0",
+    "channel": "Periodic Videos (third-party educational)",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "blue-led",
+  "year": 2014,
+  "room": "energy",
+  "images": [
+   {
+    "file": "media/images/blue-led-1.jpg",
+    "bytes": 325761,
+    "title": "File:Blue light emitting diodes over a proto-board.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_light_emitting_diodes_over_a_proto-board.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Gussisaurio"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "VqvoEDa7F54",
+    "channel": "Nobel Prize",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "graphene",
+  "year": 2010,
+  "room": "energy",
+  "images": [
+   {
+    "file": "media/images/graphene-1.jpg",
+    "bytes": 802268,
+    "title": "File:Graphen.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Graphen.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "AlexanderAlUS"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "y0m74fV4GhY",
+    "channel": "Nobel Prize",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "curiosity",
+  "year": 2012,
+  "title": "Curiosity lands on Mars (6 Aug 2012)",
+  "summary": "Rover landed in Gale crater using the 'sky crane'. Image is a later (2018) selfie.",
+  "sources": "NASA/JPL",
+  "images": [
+   {
+    "file": "media/images/more/curiosity-1.jpg",
+    "bytes": 605722,
+    "title": "File:NASA-CuriosityRover-Selfie-June2018.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:NASA-CuriosityRover-Selfie-June2018.jpg",
+    "license": "Public domain",
+    "author": "NASA / JPL-Caltech / MSSS / Seán Doran"
+   }
+  ],
+  "videos": [],
+  "room": "space",
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "new-horizons",
+  "year": 2015,
+  "title": "New Horizons flies past Pluto (14 July 2015)",
+  "summary": "First spacecraft to visit Pluto; revealed mountains and icy plains.",
+  "sources": "NASA/JHUAPL/SwRI",
+  "images": [
+   {
+    "file": "media/images/more/new-horizons-1.jpg",
+    "bytes": 367945,
+    "title": "File:Pluto-01 Stern 03 Pluto Color TXT.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+    "license": "Public domain",
+    "author": "NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research "
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "NEdvyrKokX4",
+    "channel": "NASA Video",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "B0xkupKwjfM",
+    "channel": "NASA Video",
+    "verified": "oEmbed uploader check"
+   }
+  ],
+  "room": "space"
+ },
+ {
+  "id": "parker",
+  "year": 2021,
+  "title": "Parker Solar Probe touches the Sun",
+  "summary": "Entered the solar corona in April 2021 (announced Dec 2021); closest pass 24 Dec 2024. Video is a Parker overview.",
+  "sources": "NASA",
+  "images": [
+   {
+    "file": "media/images/more/parker-1.jpg",
+    "bytes": 207590,
+    "title": "File:Parker Solar Probe.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Parker_Solar_Probe.jpg",
+    "license": "Public domain",
+    "author": "NASA/Johns Hopkins APL/Steve Gribben"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "XBudjihQKsw",
+    "channel": "NASA Goddard",
+    "verified": "oEmbed uploader check"
+   }
+  ],
+  "room": "space"
+ },
+ {
+  "id": "dart-hera",
+  "year": 2022,
+  "title": "DART hits Dimorphos (2022); Hera arrives (Nov 2026)",
+  "summary": "First test of asteroid deflection by impact; ESA Hera reached the Didymos system in November 2026 for follow-up.",
+  "sources": "NASA, ESA, DLR news 25 Nov 2026",
+  "images": [
+   {
+    "file": "media/images/more/dart-hera-1.jpg",
+    "bytes": 313099,
+    "title": "File:Dimorphos from DART aprox. 3 sec before impact.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dimorphos_from_DART_aprox._3_sec_before_impact.jpg",
+    "license": "Public domain",
+    "author": "NASA/Johns Hopkins APL"
+   },
+   {
+    "file": "media/images/more/dart-hera-2.png",
+    "bytes": 50189,
+    "title": "File:ESA Hera first close-up of Didymos.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ESA_Hera_first_close-up_of_Didymos.png",
+    "license": "CC BY 4.0",
+    "author": "ESA - European Space Agency"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "4RA8Tfa6Sck",
+    "channel": "NASA",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "lGgcxqjEqCA",
+    "channel": "European Space Agency, ESA",
+    "verified": "oEmbed uploader check"
+   }
+  ],
+  "room": "space"
+ },
+ {
+  "id": "ingenuity",
+  "year": 2021,
+  "title": "Ingenuity: first powered flight on another planet (19 Apr 2021)",
+  "summary": "Mars helicopter flew 72 times before the mission ended in 2024. Image is a later Ingenuity photo on Mars.",
+  "sources": "NASA/JPL",
+  "images": [
+   {
+    "file": "media/images/more/ingenuity-1.jpg",
+    "bytes": 400865,
+    "title": "File:NASA's Ingenuity helicopter on Mars by Perseverance Mastcam-Z, Sol 768 (53475637956).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:NASA%27s_Ingenuity_helicopter_on_Mars_by_Perseverance_Mastcam-Z,_Sol_768_(53475637956).jpg",
+    "license": "CC BY 2.0",
+    "author": "semeion.photo Credit: NASA/JPL-Caltech/ASU/Simeon Schmauß"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "wMnOo2zcjXA",
+    "channel": "NASA Jet Propulsion Laboratory",
+    "verified": "oEmbed uploader check"
+   }
+  ],
+  "room": "space"
+ },
+ {
+  "id": "osiris-rex",
+  "year": 2023,
+  "title": "OSIRIS-REx returns asteroid Bennu samples (24 Sep 2023)",
+  "summary": "Capsule landed at the Utah Test and Training Range.",
+  "sources": "NASA",
+  "images": [
+   {
+    "file": "media/images/more/osiris-rex-1.jpg",
+    "bytes": 269130,
+    "title": "File:OSIRIS-REx Sample Return (NHQ202309240003).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:OSIRIS-REx_Sample_Return_(NHQ202309240003).jpg",
+    "license": "Public domain",
+    "author": "NASA Headquarters / NASA/Keegan Barber"
+   }
+  ],
+  "videos": [],
+  "room": "space",
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "voyager",
+  "year": 2012,
+  "title": "Voyager 1 enters interstellar space",
+  "summary": "Crossed the heliopause on 25 Aug 2012; NASA confirmed it in Sept 2013.",
+  "sources": "NASA/JPL",
+  "images": [
+   {
+    "file": "media/images/more/voyager-1.jpg",
+    "bytes": 227176,
+    "title": "File:Voyager spacecraft.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg",
+    "license": "Public domain",
+    "author": "NASA/JPL"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "L4hf8HyP0LI",
+    "channel": "NASA Jet Propulsion Laboratory",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "8Ddt8xnnGGA",
+    "channel": "NASA",
+    "verified": "oEmbed uploader check"
+   }
+  ],
+  "room": "space"
+ },
+ {
+  "id": "cassini",
+  "year": 2017,
+  "title": "Cassini Grand Finale (15 Sep 2017)",
+  "summary": "Ended 13 years at Saturn with a planned dive into the planet.",
+  "sources": "NASA/JPL",
+  "images": [
+   {
+    "file": "media/images/more/cassini-1.jpg",
+    "bytes": 111948,
+    "title": "File:PIA21439 - Cassini Grand Finale Dive (Illustration).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:PIA21439_-_Cassini_Grand_Finale_Dive_(Illustration).jpg",
+    "license": "Public domain",
+    "author": "NASA/JPL-Caltech"
+   }
+  ],
+  "videos": [],
+  "room": "space",
+  "videoStatus": "pending: no verified official upload yet"
+ }
+]

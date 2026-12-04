@@ -1,0 +1,290 @@
+[
+ {
+  "id": "eclipse-2027",
+  "year": 2027,
+  "confidence": "certain",
+  "title": "Total solar eclipse, 2 August 2027",
+  "summary": "Totality up to ~6 min 23 s; path crosses Spain, Morocco, Algeria, Tunisia, Libya, Egypt, Saudi Arabia, Yemen. Image shows the 2024 eclipse, not 2027.",
+  "sources": "Verify path/duration at NASA eclipse page https://eclipse.gsfc.nasa.gov",
+  "images": [
+   {
+    "file": "media/images/future/eclipse-2027-1.jpg",
+    "bytes": 47569,
+    "title": "File:4-8-2024 total solar eclipse totality w- corona and plasma - Heavener, Oklahoma - Flickr - Thomas Shahan 3.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:4-8-2024_total_solar_eclipse_totality_w-_corona_and_plasma_-_Heavener,_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg",
+    "license": "CC BY 2.0",
+    "author": "Thomas Shahan"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "sparc-cfs",
+  "year": 2027,
+  "confidence": "company target",
+  "title": "SPARC first plasma (Commonwealth Fusion Systems)",
+  "summary": "CFS aims for first plasma in 2027 (earlier target was 2026); ARC power plant targeted early 2030s in Virginia.",
+  "sources": "IEEE Spectrum, ANS Nuclear News Feb 2026",
+  "images": [
+   {
+    "file": "media/images/future/sparc-cfs-1.jpg",
+    "bytes": 182919,
+    "title": "File:A SPARC of Fusion Energy (50402096131).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_SPARC_of_Fusion_Energy_(50402096131).jpg",
+    "license": "CC BY 2.0",
+    "author": "Steve Jurvetson from Los Altos, USA"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "ZTzkmQei2oY",
+    "channel": "Commonwealth Fusion Systems",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "i6kTlEsai0s",
+    "channel": "Commonwealth Fusion Systems",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "artemis",
+  "year": 2028,
+  "confidence": "planned, shifting",
+  "title": "Artemis: first crewed landing now Artemis IV",
+  "summary": "Feb 2026 restructure: Artemis III becomes an Earth-orbit docking test (mid-2027 target); first landing targeted early 2028 on Artemis IV. Dates have slipped before. Image: Artemis I (2022).",
+  "sources": "NASA, NPR 27 Feb 2026, Space.com",
+  "images": [
+   {
+    "file": "media/images/future/artemis-1.jpg",
+    "bytes": 165268,
+    "title": "File:Artemis I Launch (NHQ202211160010).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_(NHQ202211160010).jpg",
+    "license": "Public domain",
+    "author": "Joel Kowsky"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "apophis",
+  "year": 2029,
+  "confidence": "certain",
+  "title": "Apophis flyby, 13 April 2029",
+  "summary": "~375 m asteroid passes under 32,000 km from Earth's surface. ESA Ramses (launch April 2028) would arrive Feb 2029; NASA OSIRIS-APEX arrives ~1 month after.",
+  "sources": "ESA Planetary Defence pages; ESA status wording differs (proposal vs committed Nov 2025) - verify",
+  "images": [
+   {
+    "file": "media/images/future/apophis-1.jpg",
+    "bytes": 138388,
+    "title": "File:Asteroid Apophis 2029 Earth Flyby – Orbit Visualizations (SVS5651 - apophis 2029 flyby pov 01625).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Asteroid_Apophis_2029_Earth_Flyby_%E2%80%93_Orbit_Visualizations_(SVS5651_-_apophis_2029_flyby_pov_01625).jpg",
+    "license": "Public domain",
+    "author": "NASA's Scientific Visualization Studio - Science and Technology Corporation/Kel "
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "_mqk_5L3H08",
+    "channel": "European Space Agency, ESA",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "ibm-quantum",
+  "year": 2029,
+  "confidence": "company target",
+  "title": "IBM Starling then Blue Jay",
+  "summary": "IBM targets Starling (200 logical qubits, 100 million gates) by 2029 and Blue Jay (2,000 logical qubits, 1 billion gates) 2033+. Image: IBM System Two at Ikerbasque, not Starling.",
+  "sources": "IBM newsroom 10 June 2025; ibm.com/roadmaps/quantum",
+  "images": [
+   {
+    "file": "media/images/future/ibm-quantum-1.jpg",
+    "bytes": 395697,
+    "title": "File:IBM Q System Two Ikerbasque 01.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:IBM_Q_System_Two_Ikerbasque_01.jpg",
+    "license": "CC BY 4.0",
+    "author": "Irekia / Eusko Jaurlaritza"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "elt",
+  "year": 2029,
+  "confidence": "planned",
+  "title": "Extremely Large Telescope: first light",
+  "summary": "ESO moved first light to March 2029 and scientific first light to December 2030. Image 1 is an artist's impression.",
+  "sources": "ESO announcement ann25001 (March 2025)",
+  "images": [
+   {
+    "file": "media/images/future/elt-1.jpg",
+    "bytes": 211761,
+    "title": "File:Artist’s impression of the European Extremely Large Telescope (eso1440a).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_European_Extremely_Large_Telescope_(eso1440a).jpg",
+    "license": "CC BY 4.0",
+    "author": "ESO/L. Calçada"
+   },
+   {
+    "file": "media/images/future/elt-2.jpg",
+    "bytes": 479045,
+    "title": "File:Construction site of the Extremely Large Telescope (ann18093a).tiff",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Construction_site_of_the_Extremely_Large_Telescope_(ann18093a).tiff",
+    "license": "CC BY 4.0",
+    "author": "G. Hüdepohl (atacamaphoto.com)/ESO"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "KRcVJf0imso",
+    "channel": "European Southern Observatory (ESO)",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "iter",
+  "year": 2034,
+  "confidence": "planned (proposal)",
+  "title": "ITER: research operation 2034, D-T 2039",
+  "summary": "2024 baseline: start of research operation 2034, full magnetic energy 2036, deuterium-tritium operation 2039. Cost and dates still being validated.",
+  "sources": "ITER baseline press conference 3 July 2024",
+  "images": [
+   {
+    "file": "media/images/future/iter-1.jpg",
+    "bytes": 511749,
+    "title": "File:ITER construction in 2018 (41809718461).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ITER_construction_in_2018_(41809718461).jpg",
+    "license": "CC BY 2.0",
+    "author": "Oak Ridge National Laboratory"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "sA39vMTt-TM",
+    "channel": "iterorganization",
+    "verified": "oEmbed uploader check"
+   },
+   {
+    "youtubeId": "l4qrv4meu9g",
+    "channel": "iterorganization",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "lisa",
+  "year": 2035,
+  "confidence": "planned",
+  "title": "LISA: gravitational waves from space",
+  "summary": "ESA's three-spacecraft observatory adopted Jan 2024; launch planned 2035 on Ariane 6; OHB contract June 2025. Image is an artist's impression.",
+  "sources": "ESA LISA factsheet",
+  "images": [
+   {
+    "file": "media/images/future/lisa-1.jpg",
+    "bytes": 202243,
+    "title": "File:LISA (LASER INTERFEROMETER SPACE ANTENNA) SYMPOSIUM - DPLA - c7dadfab500f754faf1478998bf776f0.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:LISA_(LASER_INTERFEROMETER_SPACE_ANTENNA)_SYMPOSIUM_-_DPLA_-_c7dadfab500f754faf1478998bf776f0.jpg",
+    "license": "Public domain",
+    "author": "National Aeronautics and Space Administration. Goddard Space Flight Center. 5/1/"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "wQKfWMQ5c5E",
+    "channel": "NASA Goddard",
+    "verified": "oEmbed uploader check"
+   }
+  ]
+ },
+ {
+  "id": "eclipse-2045",
+  "year": 2045,
+  "confidence": "certain",
+  "title": "Total solar eclipse, 12 August 2045",
+  "summary": "Central duration ~6 min 6 s; greatest eclipse near the Bahamas; visible as total in parts of the US, Caribbean and South America. Image shows the 2017 eclipse.",
+  "sources": "NASA GSFC eclipse page SE2045Aug12T; verify exact US path",
+  "images": [
+   {
+    "file": "media/images/future/eclipse-2045-1.jpg",
+    "bytes": 67347,
+    "title": "File:Diamond Ring Total Eclipse 2017 (36878522556).jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Diamond_Ring_Total_Eclipse_2017_(36878522556).jpg",
+    "license": "Public domain",
+    "author": "Craters of the Moon National Monument & Preserve"
+   }
+  ],
+  "videos": [],
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "europa-clipper",
+  "year": 2030,
+  "title": "Europa Clipper arrives at Jupiter",
+  "summary": "Launched Oct 2024; arrival at Jupiter targeted for April 2030 to study Europa's ice shell and ocean. Image is a spacecraft diagram. Video is NASA's documentary trailer.",
+  "sources": "NASA, Scientific American; April 2030 is the most specific date found",
+  "images": [
+   {
+    "file": "media/images/future/europa-clipper-1.png",
+    "bytes": 317134,
+    "title": "File:Diagram of the Europa Clipper Spacecraft-int.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_Europa_Clipper_Spacecraft-int.png",
+    "license": "Public domain",
+    "author": "Jet Propulsion Laboratory"
+   }
+  ],
+  "videos": [
+   {
+    "youtubeId": "224QFgY9PTM",
+    "channel": "NASA",
+    "verified": "oEmbed uploader check"
+   }
+  ],
+  "confidence": "planned"
+ },
+ {
+  "id": "juice",
+  "year": 2031,
+  "title": "ESA Juice reaches Jupiter",
+  "summary": "Launched 14 April 2023; Jupiter arrival July 2031; 35 flybys of Europa, Ganymede and Callisto through Nov 2034.",
+  "sources": "ESA Juice factsheet",
+  "images": [
+   {
+    "file": "media/images/future/juice-1.png",
+    "bytes": 480273,
+    "title": "File:Juice in a nutshell ESA24640426.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Juice_in_a_nutshell_ESA24640426.png",
+    "license": "CC BY-SA 3.0 igo",
+    "author": "European Space Agency"
+   }
+  ],
+  "videos": [],
+  "confidence": "planned",
+  "videoStatus": "pending: no verified official upload yet"
+ },
+ {
+  "id": "dragonfly",
+  "year": 2034,
+  "title": "Dragonfly rotorcraft lands on Titan",
+  "summary": "Launch July 2028 on a Falcon Heavy; arrival 2034; more than 3 years of surface exploration. Image is concept art.",
+  "sources": "NASA Dragonfly blog Sept 2025, JHUAPL",
+  "images": [
+   {
+    "file": "media/images/future/dragonfly-1.png",
+    "bytes": 764079,
+    "title": "File:Dragonfly-landing.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dragonfly-landing.png",
+    "license": "Public domain",
+    "author": "NASA/JHU-APL"
+   }
+  ],
+  "videos": [],
+  "confidence": "planned",
+  "videoStatus": "pending: no verified official upload yet"
+ }
+]
