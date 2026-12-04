@@ -44,10 +44,10 @@ var mx=0,my=0,tmx=0,tmy=0,roomP=0,roomCur=0,vidReady=false,vidDur=0,capIdx=-1;
 /* ?src= is only accepted for files on this same site under /media/flow/ (so a crafted link cannot load anything else) */
 function safeSrc(p,dir){if(!p)return null;try{var u=new URL(p,location.href);return u.origin===location.origin&&u.pathname.indexOf("/"+dir+"/")!==-1?u.pathname+u.search:null}catch(e){return null}}
 var SRC=safeSrc((new URLSearchParams(location.search)).get("src"),"media/flow")||"media/flow/dream-museum.mp4";
-var BEATS=[[0,.18,"The path","There is a museum at the end of this road."],[.18,.36,"The plaza","It holds what humanity achieved from 2006 to 2026."],[.36,.54,"The gate","Real photographs. Official videos. Linked sources."],[.54,.72,"The great hall","Then everything planned for the next twenty years."],[.72,.9,"The last door","Plans move. Records do not."],[.9,1.01,"Keep scrolling","Six rooms. Forty-one exhibits."]];
+var BEATS=[[0,.46,"The avenue","There is a museum at the end of this road."],[.46,.9,"The plaza","It holds what humanity achieved from 2006 to 2026."],[.9,1.01,"Keep scrolling","Six rooms. Forty-one exhibits."]];
 function sizeRoom(){}
 ScrollTrigger.create({trigger:roomEl,start:"top top",end:"bottom bottom",onUpdate:function(s){roomP=s.progress}});
-function noFootage(){notice.hidden=false;notice.textContent="The footage for the path is not installed yet (media/flow/dream-museum.mp4). ";var a=document.createElement("a");a.href="index.html";a.textContent="Open the 3D version instead";notice.appendChild(a);capH.textContent="The footage is not installed yet.";capK.textContent="Path";capEl.style.opacity=1}
+function noFootage(){notice.hidden=false;notice.textContent="The footage for the path is not installed yet (media/flow/dream-museum.mp4). ";var a=document.createElement("a");a.href="classic.html";a.textContent="Open the classic version instead";notice.appendChild(a);capH.textContent="The footage is not installed yet.";capK.textContent="Path";capEl.style.opacity=1}
 /* the whole video is fetched first, so scrubbing never waits on the network */
 var videoReady=fetch(SRC).then(function(r){
   if(!r.ok)throw new Error("HTTP "+r.status);

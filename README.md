@@ -3,8 +3,7 @@
 A static museum of real achievements, 2006 to 2046. 28 past exhibits, 12 future-wing forecasts, Nobel Prizes 2006 to 2025.
 
 ## Run
-- **3D version (`index.html`)** is a room you fly through, then a 3D ring of all 41 exhibits (Three.js and GSAP ScrollTrigger from cdnjs, Inter from Google Fonts). `corridor.html` is the earlier corridor version.
-- Browsers block photos as 3D textures from `file://`, so the 3D pages need a web address: needs a web address, because browsers block photos as 3D textures from `file://`. In this folder run `python -m http.server 8000` and open http://localhost:8000. It loads Three.js r128 from cdnjs and two fonts from Google Fonts, so it needs internet unless you vendor them.
+- **Home page (`index.html`)** is scroll-scrubbed Google Flow footage of the museum, then the rooms list and a 3D ring of all 41 exhibits (Three.js and GSAP from cdnjs, Inter from Google Fonts). It needs a web address: in this folder run `python -m http.server 8000` and open http://localhost:8000.
 - **Classic version (`classic.html`)** is the accessible 2D site. It works by double-clicking the file.
 
 ## Layout
@@ -19,5 +18,5 @@ A static museum of real achievements, 2006 to 2046. 28 past exhibits, 12 future-
 - Exhibits without a video are marked: Curiosity, Cassini, OSIRIS-REx, Juice, Dragonfly, Artemis, IBM, both eclipses, iPS cells, mRNA, Transformer, ChatGPT, Tesla.
 - Future dates are forecasts and have changed before.
 
-## Footage version (`dream.html`)
-The intro is one Google Flow video of a single dream museum, scrubbed by scroll. Shot list and prompts: `docs/FLOW_PROMPTS.md`. Build the video with `python scripts/make_path_video.py shot1.mp4 ... shot6.mp4`, which writes `media/flow/dream-museum.mp4`. Try other footage without installing it: `dream.html?src=media/flow/yourfile.mp4`.
+## The footage
+The intro is `media/flow/dream-museum.mp4`, joined from Flow clips with `python scripts/make_path_video.py clip1.mp4 clip2.mp4 --xfade 0.8`. Shot list and prompts: `docs/FLOW_PROMPTS.md`. Try other footage without installing it: `index.html?src=media/flow/yourfile.mp4`.

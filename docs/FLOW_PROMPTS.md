@@ -40,7 +40,7 @@ python scripts/make_path_video.py shot1.mp4 shot2.mp4 shot3.mp4 shot4.mp4 shot5.
 
 This writes `media/flow/dream-museum.mp4` (keyframe every 6 frames so scrubbing is instant) and a poster image. It needs ffmpeg. Aim for under 60 MB; if it is bigger, add `--width 1100` or `--crf 26`.
 
-Then open `dream.html`. When you are happy, make it the home page: rename `index.html` to `museums-3d.html` and `dream.html` to `index.html`.
+Then reload the home page (`index.html`). The text beats in `js/dream.js` (the `BEATS` list) must match the number of shots you joined.
 
 ## 4. What the scroll shows
-The text beats in `js/dream.js` (the `BEATS` list) match the six shots: The path, The plaza, The gate, The great hall, The last door, Keep scrolling. Change the words there if your shots end up in a different order.
+The home page currently uses two shots, "The avenue" and "The plaza" (15 seconds with a soft blend). Add more shots with the commands above, then edit `BEATS` in `js/dream.js` to match.
