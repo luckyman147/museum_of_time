@@ -18,3 +18,6 @@ A static museum of real achievements, 2006 to 2046. 28 past exhibits, 12 future-
 - Some images are stand-ins (a later selfie, a diagram, artist's impressions). Their captions say so.
 - Exhibits without a video are marked: Curiosity, Cassini, OSIRIS-REx, Juice, Dragonfly, Artemis, IBM, both eclipses, iPS cells, mRNA, Transformer, ChatGPT, Tesla.
 - Future dates are forecasts and have changed before.
+
+## Footage version (`dream.html`)
+The intro is one Google Flow video of a single dream museum, scrubbed by scroll. Shot list and prompts: `docs/FLOW_PROMPTS.md`. Build the video with `python scripts/make_path_video.py shot1.mp4 ... shot6.mp4`, which writes `media/flow/dream-museum.mp4`. Try other footage without installing it: `dream.html?src=media/flow/yourfile.mp4`.

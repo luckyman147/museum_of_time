@@ -8,3 +8,6 @@ __pycache__/
 Thumbs.db
 node_modules/
 .netlify/
+media/flow/_test*
+media/brand/_test*
+media/brand/_preview*
